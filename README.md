@@ -1,3 +1,6 @@
+# Hi 👋 I'm Deepa Rajput
+Engineering student driven by curiosity and problem-solving, actively working on real-world projects to build practical and scalable solutions.
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dipa_rajput_88) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/deepa-rajput-47b425385) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:deeparajput78050@gmail.com) 
